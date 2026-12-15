@@ -1075,6 +1075,10 @@ export const pl = {
   notebookTree: {
     copyId: "Kopiuj ID notatnika",
     copyIdAfterSync: "Zsynchronizuj, aby skopiować ID notatnika",
+    hideFromAllNotes: "Ukryj we „Wszystkich notatkach”",
+    showInAllNotes: "Pokaż we „Wszystkich notatkach”",
+    visibilitySaveFailed: "Nie udało się zapisać widoczności notatnika.",
+    noteSaveFailed: "Nie udało się zapisać otwartej notatki. Zapisz ją przed ukryciem tego notatnika.",
     idCopied: "Skopiowano ID notatnika: {{id}}",
     idCopyFailed: "Nie udało się skopiować ID notatnika.",
     dragNotebook: "Przenieś notatnik „{{name}}”",
@@ -1222,6 +1226,9 @@ export const pl = {
     },
     showDescendantNotesTitle: "Pokazuj notatki z podnotatników",
     showDescendantNotesAria: "Pokazuj notatki z podnotatników w notatnikach nadrzędnych",
+    tapBodyToEditTitle: "Dotknij treści, aby edytować",
+    tapBodyToEditDescription: "Po włączeniu dotknięcie tekstu lub treści w widoku czytania otwiera edycję w dotkniętym miejscu. Gdy wyłączone, użyj podwójnego dotknięcia lub przycisku edycji.",
+    tapBodyToEditAria: "Dotknij treści notatki w widoku czytania, aby rozpocząć edycję",
     loginItem: {
       title: "Uruchamiaj po włączeniu komputera",
       aria: "Uruchamiaj EdgeEver po włączeniu komputera",

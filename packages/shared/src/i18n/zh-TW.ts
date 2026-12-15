@@ -1086,6 +1086,10 @@ export const zhTW = {
   notebookTree: {
     copyId: "複製筆記本 ID",
     copyIdAfterSync: "同步後可複製筆記本 ID",
+    hideFromAllNotes: "從全部筆記中隱藏",
+    showInAllNotes: "在全部筆記中顯示",
+    visibilitySaveFailed: "無法儲存筆記本的顯示設定。",
+    noteSaveFailed: "無法儲存目前的筆記，請儲存後再隱藏此筆記本。",
     idCopied: "筆記本 ID 已複製：{{id}}",
     idCopyFailed: "複製筆記本 ID 失敗。",
     dragNotebook: "移動筆記本「{{name}}」",
@@ -1233,6 +1237,9 @@ export const zhTW = {
     },
     showDescendantNotesTitle: "父筆記本中顯示子筆記本筆記",
     showDescendantNotesAria: "是否在父筆記本中顯示子筆記本中的筆記",
+    tapBodyToEditTitle: "點擊正文直接進入編輯",
+    tapBodyToEditDescription: "開啟後，在閱讀頁點擊正文空白或文字位置即可直接在點擊處落游標編輯；關閉時仍需雙擊正文或點擊右下角編輯按鈕。",
+    tapBodyToEditAria: "是否在閱讀頁點擊正文直接進入編輯",
     loginItem: {
       title: "開機後啟動",
       aria: "開機後啟動 EdgeEver",

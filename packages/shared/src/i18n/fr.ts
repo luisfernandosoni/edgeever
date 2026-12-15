@@ -1225,6 +1225,10 @@ export const fr = {
   notebookTree: {
     copyId: "Copier l’identifiant du carnet",
     copyIdAfterSync: "Synchronisez pour copier l’identifiant du carnet",
+    hideFromAllNotes: "Masquer dans « Toutes les notes »",
+    showInAllNotes: "Afficher dans « Toutes les notes »",
+    visibilitySaveFailed: "Impossible d’enregistrer la visibilité du carnet.",
+    noteSaveFailed: "Impossible d’enregistrer la note ouverte. Enregistrez-la avant de masquer ce carnet.",
     idCopied: "Identifiant du carnet copié : {{id}}",
     idCopyFailed: "Impossible de copier l’identifiant du carnet.",
     dragNotebook: "Déplacer le carnet « {{name}} »",
@@ -1372,6 +1376,9 @@ export const fr = {
     },
     showDescendantNotesTitle: "Afficher les notes des sous-carnets",
     showDescendantNotesAria: "Afficher les notes des sous-carnets dans les carnets parents",
+    tapBodyToEditTitle: "Toucher le texte pour modifier",
+    tapBodyToEditDescription: "Lorsque cette option est activée, toucher le texte ou l'espace du corps en mode lecture ouvre l'édition à cet endroit. Sinon, touchez deux fois ou utilisez le bouton modifier.",
+    tapBodyToEditAria: "Toucher le corps de la note en mode lecture pour passer en édition",
     loginItem: {
       title: "Lancer au démarrage",
       aria: "Lancer EdgeEver au démarrage",

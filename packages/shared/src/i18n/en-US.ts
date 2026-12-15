@@ -1067,6 +1067,10 @@ export const enUS = {
   notebookTree: {
     copyId: "Copy notebook ID",
     copyIdAfterSync: "Sync to copy notebook ID",
+    hideFromAllNotes: "Hide from All notes",
+    showInAllNotes: "Show in All notes",
+    visibilitySaveFailed: "Could not save the notebook visibility setting.",
+    noteSaveFailed: "Couldn’t save the open note. Save it before hiding this notebook.",
     idCopied: "Notebook ID copied: {{id}}",
     idCopyFailed: "Could not copy notebook ID.",
     dragNotebook: "Move notebook “{{name}}”",
@@ -1214,6 +1218,9 @@ export const enUS = {
     },
     showDescendantNotesTitle: "Show notes from sub-notebooks",
     showDescendantNotesAria: "Show notes from sub-notebooks in parent notebooks",
+    tapBodyToEditTitle: "Tap body to edit",
+    tapBodyToEditDescription: "When enabled, tapping text or body space in read view enters edit mode at that position. When off, double-tap the body or tap the edit button.",
+    tapBodyToEditAria: "Tap note body in read view to start editing",
     loginItem: {
       title: "Launch at startup",
       aria: "Launch EdgeEver at startup",

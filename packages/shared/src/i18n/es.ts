@@ -1225,6 +1225,10 @@ export const es = {
   "notebookTree": {
     "copyId": "Copiar ID de la libreta",
     "copyIdAfterSync": "Sincroniza para copiar el ID de la libreta",
+    "hideFromAllNotes": "Ocultar de «Todas las notas»",
+    "showInAllNotes": "Mostrar en «Todas las notas»",
+    "visibilitySaveFailed": "No se pudo guardar la visibilidad de la libreta.",
+    "noteSaveFailed": "No se pudo guardar la nota abierta. Guárdala antes de ocultar esta libreta.",
     "idCopied": "ID de la libreta copiado: {{id}}",
     "idCopyFailed": "No se pudo copiar el ID de la libreta.",
     "dragNotebook": "Mover libreta “{{name}}”",
@@ -1372,6 +1376,9 @@ export const es = {
     },
     "showDescendantNotesTitle": "Mostrar notas de subcuadernos",
     "showDescendantNotesAria": "Mostrar notas de subcuadernos en los cuadernos superiores",
+    "tapBodyToEditTitle": "Tocar el texto para editar",
+    "tapBodyToEditDescription": "Al activarlo, tocar el texto o un espacio del cuerpo en la vista de lectura abre la edición en ese punto. Si está desactivado, toca dos veces o usa el botón de editar.",
+    "tapBodyToEditAria": "Tocar el cuerpo de la nota en la vista de lectura para empezar a editar",
     "loginItem": {
       "title": "Abrir al iniciar sesión",
       "aria": "Iniciar EdgeEver al arrancar el sistema",

@@ -1225,6 +1225,10 @@ export const de = {
   "notebookTree": {
     "copyId": "Notizbuch-ID kopieren",
     "copyIdAfterSync": "Zum Kopieren der Notizbuch-ID synchronisieren",
+    "hideFromAllNotes": "In „Alle Notizen“ ausblenden",
+    "showInAllNotes": "In „Alle Notizen“ anzeigen",
+    "visibilitySaveFailed": "Die Sichtbarkeit des Notizbuchs konnte nicht gespeichert werden.",
+    "noteSaveFailed": "Die geöffnete Notiz konnte nicht gespeichert werden. Speichere sie, bevor du dieses Notizbuch ausblendest.",
     "idCopied": "Notizbuch-ID kopiert: {{id}}",
     "idCopyFailed": "Notizbuch-ID konnte nicht kopiert werden.",
     "dragNotebook": "Notizbuch „{{name}}“ verschieben",
@@ -1372,6 +1376,9 @@ export const de = {
     },
     "showDescendantNotesTitle": "Notizen aus Unter-Notizbüchern anzeigen",
     "showDescendantNotesAria": "Notizen aus Unter-Notizbüchern in übergeordneten Notizbüchern anzeigen",
+    "tapBodyToEditTitle": "Zum Bearbeiten auf Text tippen",
+    "tapBodyToEditDescription": "Wenn aktiviert, wechselt ein Tippen auf Text oder Leerraum in der Leseansicht direkt an dieser Stelle in den Bearbeitungsmodus. Sonst doppelt tippen oder die Bearbeiten-Schaltfläche nutzen.",
+    "tapBodyToEditAria": "In der Leseansicht auf den Notiztext tippen, um direkt zu bearbeiten",
     "loginItem": {
       "title": "Beim Systemstart ausführen",
       "aria": "EdgeEver beim Systemstart ausführen",
